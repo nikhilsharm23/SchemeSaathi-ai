@@ -1,0 +1,6 @@
+from abc import ABC, abstractmethod
+class Repository(ABC):
+    @abstractmethod
+    def read(self, session: str) -> dict: ...
+    @abstractmethod
+    def write(self, session: str, data: dict) -> None: ...

@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+.next/
+.next-production/
+.next-build-check/
+*.tsbuildinfo
+backend/data/store/
+backend/data/public_feed_cache/
+logs/
+backend/data/store/users.json

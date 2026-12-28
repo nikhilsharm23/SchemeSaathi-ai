@@ -1,0 +1,309 @@
+{
+  "_note": "Values marked TODO_VERIFY must be checked against official government sources before the demo.",
+  "schemes": [
+    {
+      "id": "pm-usp",
+      "scheme_name_hi": "पीएम-यूएसपी केंद्रीय क्षेत्र छात्रवृत्ति योजना",
+      "scheme_name": "PM-USP Central Sector Scheme of Scholarship for College and University Students",
+      "description": "Financial assistance for students pursuing higher studies, subject to merit and other conditions.",
+      "government_level": "central",
+      "state": "Uttar Pradesh",
+      "category": "education",
+      "department": "Department of Higher Education",
+      "official_url": "https://scholarships.gov.in",
+      "last_verified_at": null,
+      "verification_status": "pending",
+      "eligibility_rules": {
+        "education_levels": [
+          "undergraduate",
+          "postgraduate"
+        ],
+        "occupations": [
+          "student"
+        ],
+        "max_family_income_annual": 450000,
+        "min_age": null,
+        "max_age": null
+      },
+      "required_documents": [
+        {
+          "name": "Income certificate",
+          "purpose": "Check the current NSP requirements for proof of family income.",
+          "mandatory": true
+        },
+        {
+          "name": "Class XII marksheet",
+          "purpose": "Used to establish academic merit.",
+          "mandatory": true
+        },
+        {
+          "name": "Admission or institute details",
+          "purpose": "Used to verify your current course and institution.",
+          "mandatory": true
+        }
+      ],
+      "application_steps": [],
+      "discovery_levels": [
+        "undergraduate",
+        "postgraduate"
+      ],
+      "source_url": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/PM_USP_CSSS_guidelines.pdf",
+      "source_name": "Ministry of Education — PM-USP CSSS guidelines",
+      "source_checked_at": "2026-12-22",
+      "description_hi": "उच्च शिक्षा के विद्यार्थियों के लिए आर्थिक सहायता। मेरिट और अन्य शर्तें लागू हैं।",
+      "additional_rules": {
+        "class12_percentile": 80,
+        "regular_degree": true,
+        "recognized_institution": true,
+        "other_scholarship": false,
+        "gap_after_class12": false,
+        "first_year": true
+      },
+      "reference_url": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/FAQs_PM_USP2526.pdf",
+      "application_url": "https://scholarships.gov.in/Students",
+      "manual_checks": [
+        "Confirm your board-specific merit cutoff and current application window on NSP."
+      ],
+      "portal_home_url": "https://scholarships.gov.in/"
+    },
+    {
+      "id": "nmmss",
+      "scheme_name_hi": "राष्ट्रीय आय एवं योग्यता आधारित छात्रवृत्ति योजना",
+      "scheme_name": "National Means-cum-Merit Scholarship Scheme",
+      "description": "Supports selected students in Classes IX to XII in eligible government, aided and local body schools. Fresh awards follow the Class VIII selection test.",
+      "government_level": "central",
+      "state": "Uttar Pradesh",
+      "category": "education",
+      "department": "Department of School Education and Literacy",
+      "official_url": "https://scholarships.gov.in",
+      "last_verified_at": null,
+      "verification_status": "pending",
+      "eligibility_rules": {
+        "education_levels": [
+          "class_9",
+          "class_10",
+          "class_11",
+          "class_12"
+        ],
+        "occupations": [
+          "student"
+        ],
+        "max_family_income_annual": 350000,
+        "min_age": null,
+        "max_age": null
+      },
+      "required_documents": [
+        {
+          "name": "School and selection details",
+          "purpose": "Confirm the current requirements with your school and NSP.",
+          "mandatory": true
+        },
+        {
+          "name": "Income certificate",
+          "purpose": "Check the portal for accepted income proof.",
+          "mandatory": true
+        }
+      ],
+      "application_steps": [],
+      "discovery_levels": [
+        "class_9",
+        "class_10",
+        "class_11",
+        "class_12"
+      ],
+      "source_url": "https://www.education.gov.in/sites/upload_files/mhrd/files/document-reports/MoE_AR_En.pdf#page=59",
+      "source_name": "Ministry of Education — NMMSS annual report 2024–25",
+      "source_checked_at": "2026-12-22",
+      "manual_checks": [
+        "Confirm school type, selection or existing award, and renewal conditions with your school or NSP."
+      ],
+      "description_hi": "पात्र सरकारी और सहायता प्राप्त स्कूलों के चयनित कक्षा 9 से 12 के विद्यार्थियों के लिए सहायता।",
+      "application_url": "https://scholarships.gov.in/Students",
+      "portal_home_url": "https://scholarships.gov.in/"
+    },
+    {
+      "id": "up-post",
+      "scheme_name_hi": "उत्तर प्रदेश दशमोत्तर छात्रवृत्ति",
+      "scheme_name": "UP Post-Matric Scholarship",
+      "description": "State scholarship and fee reimbursement support for eligible students. Rules vary by category and course.",
+      "government_level": "state",
+      "state": "Uttar Pradesh",
+      "category": "education",
+      "department": "Uttar Pradesh Scholarship and Fee Reimbursement",
+      "official_url": "https://scholarship.up.gov.in",
+      "last_verified_at": null,
+      "verification_status": "pending",
+      "eligibility_rules": {
+        "education_levels": [
+          "class_11",
+          "class_12",
+          "undergraduate",
+          "postgraduate"
+        ],
+        "occupations": [
+          "student"
+        ],
+        "max_family_income_annual": null,
+        "min_age": null,
+        "max_age": null
+      },
+      "required_documents": [
+        {
+          "name": "Income certificate",
+          "purpose": "Check the portal for accepted income proof.",
+          "mandatory": false
+        },
+        {
+          "name": "Student and institution details",
+          "purpose": "Confirm the current document list with your institution.",
+          "mandatory": false
+        }
+      ],
+      "application_steps": [],
+      "discovery_levels": [
+        "class_11",
+        "class_12",
+        "undergraduate",
+        "postgraduate"
+      ],
+      "source_url": "https://scholarship.up.gov.in",
+      "source_name": "UP Post-Matric Scholarship",
+      "source_checked_at": null,
+      "application_url": "https://scholarship.up.gov.in/",
+      "description_hi": "पात्र विद्यार्थियों के लिए राज्य छात्रवृत्ति और शुल्क प्रतिपूर्ति। नियम श्रेणी और पाठ्यक्रम के अनुसार बदलते हैं।",
+      "manual_checks": [
+        "Confirm category-specific income limits, course and institution rules, and the current application window on the UP portal."
+      ]
+    },
+    {
+      "id": "up-pre",
+      "scheme_name_hi": "उत्तर प्रदेश पूर्वदशम छात्रवृत्ति",
+      "scheme_name": "UP Pre-Matric Scholarship",
+      "description": "State scholarship and fee reimbursement support for eligible students. Rules vary by category and course.",
+      "government_level": "state",
+      "state": "Uttar Pradesh",
+      "category": "education",
+      "department": "Uttar Pradesh Scholarship and Fee Reimbursement",
+      "official_url": "https://scholarship.up.gov.in",
+      "last_verified_at": null,
+      "verification_status": "pending",
+      "eligibility_rules": {
+        "education_levels": [
+          "class_9",
+          "class_10"
+        ],
+        "occupations": [
+          "student"
+        ],
+        "max_family_income_annual": null,
+        "min_age": null,
+        "max_age": null
+      },
+      "required_documents": [
+        {
+          "name": "Income certificate",
+          "purpose": "Check the portal for accepted income proof.",
+          "mandatory": false
+        },
+        {
+          "name": "Student and institution details",
+          "purpose": "Confirm the current document list with your institution.",
+          "mandatory": false
+        }
+      ],
+      "application_steps": [],
+      "discovery_levels": [
+        "class_9",
+        "class_10"
+      ],
+      "source_url": "https://scholarship.up.gov.in",
+      "source_name": "UP Pre-Matric Scholarship",
+      "source_checked_at": null,
+      "application_url": "https://scholarship.up.gov.in/",
+      "description_hi": "पात्र विद्यार्थियों के लिए राज्य छात्रवृत्ति और शुल्क प्रतिपूर्ति। नियम श्रेणी और पाठ्यक्रम के अनुसार बदलते हैं।",
+      "manual_checks": [
+        "Confirm category-specific income limits, course and institution rules, and the current application window on the UP portal."
+      ]
+    },
+    {
+      "id": "pm-kisan",
+      "scheme_name_hi": "प्रधानमंत्री किसान सम्मान निधि",
+      "scheme_name": "PM-KISAN Samman Nidhi",
+      "description": "Income support for eligible landholding farmer families, subject to exclusions.",
+      "description_hi": "पात्र भूमिधारक किसान परिवारों को आय सहायता, कुछ अपवाद लागू हैं।",
+      "government_level": "central",
+      "state": "Uttar Pradesh",
+      "category": "agriculture",
+      "department": "Department of Agriculture and Farmers Welfare",
+      "official_url": "https://pmkisan.gov.in/",
+      "application_url": "https://pmkisan.gov.in/",
+      "source_url": "https://pmkisan.gov.in/Documents/RevisedPM-KISANOperationalGuidelines%28English%29.pdf",
+      "source_name": "PM-KISAN Samman Nidhi guidelines",
+      "last_verified_at": null,
+      "verification_status": "pending",
+      "discovery_levels": [],
+      "eligibility_rules": {
+        "occupations": [
+          "farmer"
+        ],
+        "min_age": null,
+        "max_age": null,
+        "max_family_income_annual": null
+      },
+      "profile_requirements": {
+        "cultivable_land": true
+      },
+      "manual_checks": [
+        "Confirm land records, family exclusions and current registration requirements on the PM-KISAN portal."
+      ],
+      "required_documents": [
+        {
+          "name": "Land record details",
+          "purpose": "Confirm the record requirements on the portal.",
+          "mandatory": false
+        }
+      ],
+      "application_steps": [],
+      "portal_home_url": "https://pmkisan.gov.in/"
+    },
+    {
+      "id": "pmegp",
+      "scheme_name_hi": "प्रधानमंत्री रोजगार सृजन कार्यक्रम पीएमईजीपी",
+      "scheme_name": "Prime Minister's Employment Generation Programme (PMEGP)",
+      "description": "Support for setting up eligible new micro enterprises through a bank-linked programme.",
+      "description_hi": "बैंक से जुड़ी योजना के माध्यम से पात्र नए सूक्ष्म उद्यम स्थापित करने में सहायता।",
+      "government_level": "central",
+      "state": "Uttar Pradesh",
+      "category": "business",
+      "department": "Khadi and Village Industries Commission",
+      "official_url": "https://kviconline.gov.in/",
+      "application_url": "https://kviconline.gov.in/",
+      "source_url": "https://kviconline.gov.in/pmegpeportal/dashboard/notification/Revised_PMEGP_Scheme_Guidelines_07122023_compressed.pdf",
+      "source_name": "Prime Minister's Employment Generation Programme (PMEGP) guidelines",
+      "last_verified_at": null,
+      "verification_status": "pending",
+      "discovery_levels": [],
+      "eligibility_rules": {
+        "occupations": [],
+        "min_age": 18,
+        "max_age": null,
+        "max_family_income_annual": null
+      },
+      "profile_requirements": {
+        "new_enterprise": true
+      },
+      "manual_checks": [
+        "Confirm project eligibility, education requirements, prior subsidy rules and bank approval on the PMEGP portal."
+      ],
+      "required_documents": [
+        {
+          "name": "Project report",
+          "purpose": "Check the current application requirements with KVIC.",
+          "mandatory": false
+        }
+      ],
+      "application_steps": [],
+      "portal_home_url": "https://kviconline.gov.in/"
+    }
+  ]
+}
