@@ -95,6 +95,21 @@ Successful public feed results are cached in `backend/data/public_feed_cache`. I
 
 The browser calls the frontend's `/backend-api` path. If the backend runs on a different host or port, set `API_INTERNAL_URL` before starting or building Next.js.
 
+## Deploy on Vercel
+
+Import this repository into Vercel and set **Root Directory** to
+`schemesaathi-ai/frontend`. Vercel uses the included `vercel.json`, installs
+with `npm ci`, and builds with `npm run build`.
+
+The frontend needs the FastAPI backend at runtime. Deploy `schemesaathi-ai/backend`
+to a Python ASGI host (for example, Render or Railway) with start command
+`uvicorn app.main:app --host 0.0.0.0 --port $PORT`, and set
+`STORAGE_BACKEND=postgres` plus `DATABASE_URL` there for persistent hosted data.
+In Vercel Project Settings → Environment Variables, set `API_INTERNAL_URL` to
+the backend's public base URL (for example `https://your-api.example.com`,
+without `/api`). Redeploy after adding or changing the variable. The Vercel
+deployment serves the frontend; API requests are proxied to that backend.
+
 ## Tests
 
 Run `cd backend && pytest`. Run `cd frontend && npm run build` for the production build.
